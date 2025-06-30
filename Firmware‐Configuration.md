@@ -37,11 +37,11 @@ These two files control almost all printer behavior.
 #define TEMP_SENSOR_BED 1
 
 
-### **⚙️ Steps Per Millimeter**
+⚙️ Steps Per Millimeter
 
 #define DEFAULT_AXIS_STEPS_PER_UNIT { 80, 80, 2560, 500 }
 
-### **📏 Build Volume**
+📏 Build Volume
 
 
 #define X_BED_SIZE 200
@@ -55,7 +55,7 @@ If you’re using a 12864 LCD screen:
 
 #define REPRAP_DISCOUNT_FULL_GRAPHIC_SMART_CONTROLLER
 
-**### 🔼 Uploading the Firmware**
+ 🔼 Uploading the Firmware
 
 Steps to build and flash Marlin using PlatformIO:
 
