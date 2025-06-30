@@ -6,7 +6,7 @@ This page summarizes how to configure the Marlin firmware for your 3D printer se
 
 ## 📁 Firmware Location
 
-**## firmware/Marlin_V2/Marlin-2.1.2.4/**
+firmware/Marlin_V2/Marlin-2.1.2.4/
 
 
 > Open the folder using **VS Code** with the **PlatformIO** extension installed.
